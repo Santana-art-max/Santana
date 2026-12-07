@@ -1,0 +1,11 @@
+# my first small project
+
+pass_mark = 70
+grade = (input('grades: ')) .split()
+
+for g in grade:
+      g = int(g)
+      if g > pass_mark:
+           print(g, 'passed')
+      else:
+           print(g, 'failed')
